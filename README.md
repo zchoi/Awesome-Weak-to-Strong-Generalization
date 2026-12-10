@@ -129,6 +129,9 @@ We organize the literature into the following categories:
 
 > (持续更新，欢迎 PR)
 
+#### 2026
+- [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html), JMLR 2026
+
 #### 2025
 - [ ] Paper A  
 - [ ] Paper B  
